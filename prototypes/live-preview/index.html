@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prototype: live preview</title>
+  </head>
+  <body>
+    <header class="toolbar">
+      <div class="modes" role="group" aria-label="View">
+        <button type="button" data-mode="source">Source</button>
+        <button type="button" data-mode="split">Split</button>
+        <button type="button" data-mode="preview">Preview</button>
+      </div>
+      <label><input type="checkbox" id="lock-scroll" checked /> Lock scroll</label>
+      <span class="hint">Ctrl+E switches between Source and Preview</span>
+    </header>
+    <main id="panes">
+      <div class="pane" id="source"></div>
+      <div class="pane" id="preview"></div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

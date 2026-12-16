@@ -1,0 +1,89 @@
+body {
+  margin: 0;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  color: #222;
+  font-family: system-ui, sans-serif;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #ccc;
+}
+
+.modes {
+  display: flex;
+}
+
+.modes button {
+  font: inherit;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid #aaa;
+  background: #f4f4f4;
+  cursor: pointer;
+}
+
+.modes button + button {
+  border-left: none;
+}
+
+.modes button[aria-pressed="true"] {
+  background: #6a9fd8;
+  border-color: #6a9fd8;
+  color: #fff;
+}
+
+.hint {
+  color: #666;
+  font-size: 0.875rem;
+}
+
+#panes {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  gap: 1rem;
+  padding: 1rem;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+#panes[data-mode="source"],
+#panes[data-mode="preview"] {
+  grid-template-columns: minmax(0, 50rem);
+  justify-content: center;
+}
+
+#panes[data-mode="source"] #preview,
+#panes[data-mode="preview"] #source {
+  display: none;
+}
+
+/* Narrow screens: split stacks source above preview. */
+@media (max-width: 700px) {
+  #panes[data-mode="split"] {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+.pane {
+  min-width: 0;
+  min-height: 0;
+}
+
+.pane > .cm-editor {
+  height: 100%;
+  border: 1px solid #ccc;
+  font-family: ui-monospace, "DejaVu Sans Mono", monospace;
+  font-size: 1rem;
+}
+
+.pane > .cm-editor.cm-focused {
+  outline: 2px solid #6a9fd8;
+}

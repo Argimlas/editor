@@ -1,0 +1,11 @@
+[package]
+name = "typst-export"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pulldown-cmark = { version = "0.13.6", default-features = false }
+typst = "0.15.1"
+typst-as-lib = { version = "0.18.0", features = ["typst-kit-fonts", "typst-kit-embed-fonts"] }
+typst-layout = "0.15.1"
+typst-pdf = "0.15.1"

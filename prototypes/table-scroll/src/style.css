@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  padding: 1rem;
+  background: #fff;
+  color: #222;
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 50rem;
+  margin: 0 auto;
+}
+
+#editor .cm-editor {
+  border: 1px solid #ccc;
+  font-family: ui-monospace, "DejaVu Sans Mono", monospace;
+  font-size: 1rem;
+}
+
+#editor .cm-editor.cm-focused {
+  outline: 2px solid #6a9fd8;
+}
