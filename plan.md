@@ -41,7 +41,7 @@ In short: "Overleaf for Markdown, offline, powered by Typst".
 | Captions | Pandoc syntax: a lone image `![Caption](img.png){#fig:id}` becomes a figure, `: Caption {#tbl:id}` before or after a table is its caption. References as `[@fig:id]` | Same as Pandoc, Quarto and Zettlr, with labels like pandoc-crossref. Reads cleanly, unlike HTML `<figure>`. On GitHub the caption shows as alt text or a plain paragraph. Bare `@fig:id` (pandoc-crossref) can be added later as one more conversion step in the core |
 | Links between files | standard Markdown links `[text](file.md)` | Work everywhere (Zed, GitHub, PDF), unlike `[[file]]` |
 | Desktop app or web | desktop app on the laptop first | I work almost only on the laptop, and the files are local there. Works offline and needs no service on the server that I'd have to secure |
-| Sync | Syncthing, no sync of our own | Already running (`/srv/shared` → laptop), on Android via Syncthing-Fork. A custom sync would be hard (conflicts, deletes, renames) |
+| Sync | Syncthing, no sync of our own | Already running between my devices, on Android via Syncthing-Fork. A custom sync would be hard (conflicts, deletes, renames) |
 | Settings | as a file, like Zed's `settings.json` | Syncthing carries them to every device, and I can read and edit them by hand |
 | Open source | yes, public | License still open, see below |
 
